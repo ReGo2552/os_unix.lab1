@@ -12,3 +12,4 @@
 
 1. [os_lab1_monitors](os/os_lab1_monitors/) - монитор на C с POSIX threads.
 2. [os_lab2_signals](os/os_lab2_signals/) - TCP-сервер и обработка SIGHUP через pselect на C.
+3. [os_lab3_proc](os/os_lab3_proc/) - модуль ядра Linux и файл `/proc/tsulab`.
