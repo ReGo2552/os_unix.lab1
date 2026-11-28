@@ -7,14 +7,12 @@
 
 static struct proc_dir_entry *proc_file;
 
-static ssize_t tsulab_read(struct file *file, char __user *buffer,
-			   size_t count, loff_t *offset)
+static ssize_t tsulab_read(struct file *file, char __user *buffer, size_t count, loff_t *offset)
 {
 	char message[64];
 	int length;
 
-	length = scnprintf(message, sizeof(message), "Page size: %lu bytes\n",
-			   (unsigned long)PAGE_SIZE);
+	length = scnprintf(message, sizeof(message), "Page size: %lu bytes\n", (unsigned long)PAGE_SIZE);
 	return simple_read_from_buffer(buffer, count, offset, message, length);
 }
 
