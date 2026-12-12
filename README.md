@@ -7,6 +7,8 @@
 1. [lab1_build](os_unix/lab1_build/) - скрипт сборки на POSIX Shell.
 2. [lab2_concurrent_container](os_unix/lab2_concurrent_container/) - конкурентный контейнер (Docker + flock).
 3. [lab3_hardlinks](os_unix/lab3_hardlinks/) - замена одинаковых файлов жёсткими ссылками на C++17.
+4. [lab4_scalable_service](os_unix/lab4_scalable_service/) - горизонтально масштабируемый сервис (Go + Kafka + Docker Compose).
+5. [lab5_zero_block](os_unix/lab5_zero_block/) - модуль ядра Linux, блочное устройство (имитатор `/dev/zero`, `blk-mq`).
 
 ## Операционные системы
 
